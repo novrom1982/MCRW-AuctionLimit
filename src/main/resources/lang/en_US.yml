@@ -1,0 +1,6 @@
+prefix: "<gradient:#FB9C08:#FFD700><bold>Auction</bold></gradient> <dark_gray>»</dark_gray> "
+sell-limit-exceeded: "{prefix}<red>Maximum price for direct sale is <gold>{limit}₽</gold>!</red> <gray>To list an item higher (up to <yellow>{bid_limit}₽</yellow>), use bidding:</gray> <green>/ah bid <price></green>"
+bid-limit-exceeded: "{prefix}<red>Maximum price for bidding is <gold>{limit}₽</gold>!</red>"
+reload-success: "{prefix}<green>Configuration and language files reloaded successfully.</green>"
+no-permission: "{prefix}<red>You do not have permission to execute this command.</red>"
+usage: "{prefix}<gray>Usage:</gray> <yellow>/mcrwal reload</yellow>"
