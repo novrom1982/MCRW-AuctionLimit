@@ -1,0 +1,18 @@
+# Язык сообщений: ru_RU или en_US
+language: "ru_RU"
+
+# Раздельные лимиты цен (в expansions.yml у PlayerAuctions должен стоять общий потолок >= max-bid-price, например 1000000)
+limits:
+  # Максимальная цена для обычной продажи (/ah sell)
+  max-sell-price: 50000.0
+  # Максимальная начальная и конечная ставка для торгов (/ah bid)
+  max-bid-price: 1000000.0
+
+# Команды аукциона, которые проверяются при прямом вводе
+command-aliases:
+  - "ah"
+  - "pa"
+  - "auction"
+  - "auctions"
+  - "playerauction"
+  - "playerauctions"
