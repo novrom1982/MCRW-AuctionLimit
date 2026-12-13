@@ -1,0 +1,22 @@
+name: MCRW-AuctionLimit
+version: '1.0.0'
+main: ru.mcrealworld.auctionlimit.MCRWAuctionLimit
+api-version: '26.3'
+depend: [PlayerAuctions]
+author: novrom1982
+description: Раздельные лимиты максимальной цены для продажи и торгов на аукционе
+
+commands:
+  mcrwauctionlimit:
+    description: Управление плагином MCRW-AuctionLimit
+    usage: /mcrwauctionlimit reload
+    aliases: [mcrwal, auctionlimit]
+    permission: mcrw.auctionlimit.admin
+
+permissions:
+  mcrw.auctionlimit.admin:
+    description: Доступ к перезагрузке конфигурации MCRW-AuctionLimit
+    default: op
+  mcrw.auctionlimit.bypass:
+    description: Обход лимитов цен на обычную продажу и торги
+    default: op
