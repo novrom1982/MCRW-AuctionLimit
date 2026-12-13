@@ -1,0 +1,6 @@
+prefix: "<gradient:#FB9C08:#FFD700><bold>Аукцион</bold></gradient> <dark_gray>»</dark_gray> "
+sell-limit-exceeded: "{prefix}<red>Максимальная цена для обычной продажи — <gold>{limit}₽</gold>!</red> <gray>Чтобы выставить предмет дороже (до <yellow>{bid_limit}₽</yellow>), используй торги:</gray> <green>/ah bid <цена></green>"
+bid-limit-exceeded: "{prefix}<red>Максимальная цена для торгов — <gold>{limit}₽</gold>!</red>"
+reload-success: "{prefix}<green>Конфигурация и языковые файлы успешно перезагружены.</green>"
+no-permission: "{prefix}<red>У вас недостаточно прав для выполнения этой команды.</red>"
+usage: "{prefix}<gray>Использование:</gray> <yellow>/mcrwal reload</yellow>"
